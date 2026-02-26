@@ -1,6 +1,9 @@
 # Flappy-Bird-Kadir-Karaoğlu
 
-[Drag and drop your video or GIF here]
+
+https://github.com/user-attachments/assets/e4b55fea-68b3-4d28-a9c3-e746030e7492
+
+
 
 ## Description
 This is a simple desktop game inspired by Flappy Bird. It is built using C# and Windows Forms. The goal is to fly the bird through the gaps in the pipes without crashing.
